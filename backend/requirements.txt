@@ -1,0 +1,7 @@
+fastapi==0.104.0             # FastAPI framework
+uvicorn[standard]==0.23.2    # ASGI server to run FastAPI
+torch==2.2.0                 # PyTorch (CPU/GPU depending on your setup)
+torchvision==0.17.1          # PyTorch vision utilities
+pillow==10.1.0               # For image reading/processing
+pandas==2.1.0                # Optional, for CSV output if needed
+python-multipart==0.0.6      # For file uploads in FastAPI

@@ -1,0 +1,17 @@
+Art_Nouveau
+Baroque
+Cubism
+Early_Renaissance
+Expressionism
+High_Renaissance
+Impressionism
+Mannerism_Late_Renaissance
+Minimalism
+Naive_Art_Primitivism
+Northern_Renaissance
+Pop_Art
+Post_Impressionism
+Realism
+Rococo
+Symbolism
+Ukiyo_e

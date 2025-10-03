@@ -1,0 +1,60 @@
+# ==========================
+# Python / FastAPI
+# ==========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python environment variables
+.env
+
+# PyTorch cache / temp files
+*.pth
+*.pt
+*.ckpt
+
+# Logs
+*.log
+
+# Editor configs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# ==========================
+# Node / React / Vite
+# ==========================
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite cache
+.vite/
+
+# ==========================
+# Misc
+# ==========================
+*.swp
+*.swo
+*.bak
+*.tmp
+
